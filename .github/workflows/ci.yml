@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout/checkout@v6
 
       - name: Set up Go
-        uses: actions/setuop-go@v6
+        uses: actions/setup-go@v6
         with:
           go-version: "1.27.1"
       - name: print go version
