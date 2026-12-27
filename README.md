@@ -24,4 +24,4 @@ You do *not* need to set up a database or any interactivity on the webpage yet. 
 
 Giorgi's version of Boot.dev's Notely app
 
-![test coverage](https://github.com/ge52wux/learn-cicd-starter/.githubs/workflows/c1.yml/badge.svg)
+![test coverage](https://github.com/ge52wux/learn-cicd-starter/actions/workflows/ci.yml/badge.svg)
